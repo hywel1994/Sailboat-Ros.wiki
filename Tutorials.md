@@ -9,7 +9,7 @@ gazebo version: gazebo 7.0 (will be installed if you install ros-kinetic-desktop
 
 http://wiki.ros.org/
 
-链接：https://pan.baidu.com/s/1G96lU8NvxCCJARXbsZDVVA 密码：thon
+https://pan.baidu.com/s/1G96lU8NvxCCJARXbsZDVVA password：thon
 
 book recommend:
 
